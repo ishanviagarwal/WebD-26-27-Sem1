@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment 6 - ShopEasy E-commerce Product Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #222;
+      color: #fff;
+      text-align: center;
+      padding: 14px;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .product-card {
+      width: 320px;
+      margin: 28px auto;
+      padding: 16px;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+    .product-image {
+      width: 100%;
+      height: 180px;
+      background-color: #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+    .product-title {
+      margin: 0 0 6px;
+      font-size: 16px;
+      color: #111;
+    }
+    .product-desc {
+      margin: 0 0 10px;
+      font-size: 12px;
+      color: #666;
+    }
+    .product-price {
+      margin: 0 0 12px;
+      font-size: 14px;
+    }
+    .price-now {
+      color: #2e7d32;
+      font-weight: bold;
+      margin-right: 6px;
+    }
+    .price-old {
+      color: #999;
+      text-decoration: line-through;
+    }
+    .add-btn {
+      width: 100%;
+      padding: 10px;
+      background-color: #1976d2;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>ShopEasy</header>
+
+  <main>
+    <div class="product-card">
+      <div class="product-image">
+        <svg width="140" height="140" viewBox="0 0 100 100" aria-label="Classic Cotton T-Shirt">
+          <path d="M25,20 L38,15 C42,22 58,22 62,15 L75,20 L90,38 L78,48 L72,42 L72,88 L28,88 L28,42 L22,48 L10,38 Z" fill="#0d7a3e"/>
+        </svg>
+      </div>
+      <h2 class="product-title">Classic Cotton T-Shirt</h2>
+      <p class="product-desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+      <p class="product-price">
+        <span class="price-now">&#8377;799</span>
+        <span class="price-old">&#8377;1,199</span>
+      </p>
+      <button type="button" class="add-btn">Add to Cart</button>
+    </div>
+  </main>
+</body>
+</html>
