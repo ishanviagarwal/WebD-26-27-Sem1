@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty Information</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .faculty {
+            background-color: white;
+            width: 290px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px gray;
+            transition: 0.3s;
+        }
+
+        .faculty:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 15px gray;
+        }
+
+        
+.initials {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: lightblue;
+    color: darkblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin: auto;
+}
+
+button {
+    background-color: darkblue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: blue;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Our Faculty Members</h1>
+
+<div class="container">
+
+    <div class="faculty">
+        <div class="initials">PM</div>
+        <h3>Dr. Priti Madan</h3>
+        <p>Designation: Professor</p>
+        <p>Department: ELCE</p>
+        <p>Email: Priti@college.com</p>
+        <button>Know More</button>
+    </div>
+
+    <div class="faculty">
+        <div class="initials">DD</div>
+        <h3>Dr. Deepti Deshmukh</h3>
+        <p>Designation: Associate Professor</p>
+        <p>Department: IT</p>
+        <p>Email: Deepti@college.com</p>
+        <button>Know More</button>
+    </div>
+
+    <div class="faculty">
+        <div class="initials">SPC</div>
+        <h3>Dr. Shanu Priya Chauhan</h3>
+        <p>Designation: Assistant Professor</p>
+        <p>Department: IT</p>
+        <p>Email: shanupriya@college.com</p>
+        <button>Know More</button>
+    </div>
+
+    <div class="faculty">
+        <div class="initials">AG</div>
+        <h3>Dr. Anubha Gupta</h3>
+        <p>Designation: Professor</p>
+        <p>Department: Physics</p>
+        <p>Email: anubha@college.com</p>
+        <button>Know More</button>
+    </div>
+
+</div>
+
+</body>
+</html>
